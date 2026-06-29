@@ -4,7 +4,7 @@
   >
     <section class="mx-auto flex max-w-4xl flex-col items-center gap-8 text-center">
       <p class="font-display text-xs tracking-[0.22em] text-muted-foreground uppercase">
-        算法实验室
+        YouSeeAlgo
       </p>
       <h1 class="max-w-3xl text-4xl leading-[1.1] tracking-tight text-charcoal md:text-6xl">
         一步步看清算法在做什么

@@ -13,7 +13,7 @@ import {
 } from '@/features/compare/types';
 import type { ComparisonGroup } from '@/types/algorithm';
 
-const COMPARE_LAST_GROUP_KEY = 'algo-compare:last-group';
+const COMPARE_LAST_GROUP_KEY = 'youseealgo-compare:last-group';
 
 function readStoredCompareGroup(): ComparisonGroup | undefined {
   if (typeof window === 'undefined') {

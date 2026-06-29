@@ -55,7 +55,7 @@ describe('useAlgorithmComparisonStore', () => {
       store.setPreferredGroup('graph-traversal');
 
       expect(store.compareGroup).toBe('graph-traversal');
-      expect(mockSetItem).toHaveBeenCalledWith('algo-compare:last-group', 'graph-traversal');
+      expect(mockSetItem).toHaveBeenCalledWith('youseealgo-compare:last-group', 'graph-traversal');
     });
   });
 

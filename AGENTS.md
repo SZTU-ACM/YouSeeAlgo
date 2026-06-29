@@ -2,7 +2,7 @@
 
 ## 0. 项目概述
 
-**算法可视化实验室** — 基于 Vue 3 + TypeScript + Vite 的单页算法可视化应用，内置 4 种排序算法（冒泡、插入、归并、快速）和 2 种图遍历算法（BFS、DFS），支持并排对比模式。
+**YouSeeAlgo** — 基于 Vue 3 + TypeScript + Vite 的单页算法可视化应用，内置 4 种排序算法（冒泡、插入、归并、快速）和 2 种图遍历算法（BFS、DFS），支持并排对比模式。
 
 - 前端框架：Vue 3（Composition API）+ TypeScript（严格模式）
 - 构建工具：Vite 8
